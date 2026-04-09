@@ -1,0 +1,1 @@
+import React from 'react';\n\nconst ProfileCard = ({ profile }) => {\n  return (\n    <div className="profile-card">\n      <h3>{profile.name}</h3>\n      <p>{profile.bio}</p>\n    </div>\n  );\n};\n\nexport default ProfileCard;

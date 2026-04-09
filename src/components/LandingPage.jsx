@@ -1,0 +1,1 @@
+import React from 'react';\n\nconst LandingPage = () => {\n  return (\n    <div>\n      <h1>Welcome to the Simple Dating App</h1>\n    </div>\n  );\n};\n\nexport default LandingPage;

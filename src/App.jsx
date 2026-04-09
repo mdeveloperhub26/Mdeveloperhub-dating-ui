@@ -1,0 +1,1 @@
+import React from 'react';\nimport LandingPage from './components/LandingPage';\n\nfunction App() {\n  return (\n    <div className="App">\n      <LandingPage />\n    </div>\n  );\n} \n\nexport default App;

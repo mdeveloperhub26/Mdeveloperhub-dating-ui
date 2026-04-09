@@ -1,0 +1,1 @@
+import React from 'react';\n\nconst ProfileBrowser = () => {\n  return (\n    <div>\n      <h2>Profile Browser</h2>\n    </div>\n  );\n};\n\nexport default ProfileBrowser;
